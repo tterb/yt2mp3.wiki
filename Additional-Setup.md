@@ -1,4 +1,4 @@
-The project utilizes the [pydub](https://github.com/jiaaro/pydub) package for audio-file manipulation, which requires that a multimedia decoding library to function properly.  
+The project utilizes the [**pydub**](https://github.com/jiaaro/pydub) package for audio-file manipulation, which requires that a multimedia decoding library to function properly.  
 
 You may use [**libav**](https://www.libav.org/) or [**ffmpeg**](http://ffmpeg.org/).
 
